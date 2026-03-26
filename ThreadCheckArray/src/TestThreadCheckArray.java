@@ -1,6 +1,12 @@
 import java.util.Scanner;
 
 public class TestThreadCheckArray {
+	
+	
+	/**
+	 * The main function that starts the project
+	 * @param args
+	 */
 	public static void main(String[] args) {
 		try (Scanner input = new Scanner(System.in)) {
 			Thread thread1, thread2;
